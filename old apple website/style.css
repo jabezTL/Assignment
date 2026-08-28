@@ -1,0 +1,401 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    color: #111;
+}
+
+a {
+    text-decoration: none;
+    color: #06c;
+    cursor: pointer;
+}
+
+
+/* HEADER */
+
+header {
+    height: 47px;
+    background: #050505;
+    position: sticky;
+    top: 0;
+}
+
+nav {
+    max-width: 1000px;
+    height: 44px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    color: #ddd;
+    font-size: 15px;
+    font-weight: 200;
+}
+
+nav .apple img{
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+}
+
+nav .search {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+}
+
+nav .cart {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+}
+
+/* LARGE SECTIONS */
+
+.hero {
+    height: 700px;
+    text-align: center;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.hero .price1 {
+    color: black;
+    margin-bottom: 3px;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 56px;
+    font-weight: 600;
+    padding-top: 30px;
+}
+
+.hero .description {
+    margin: 0;
+    font-size: 27px;
+}
+.price {
+    color: darkgrey;
+    font-size: 17px;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    font-size: 17px;
+    padding: 10px;
+}
+
+/* .hero img {
+    display: block;
+    margin: 15px auto 0;
+    max-width: 500px;
+    height: 270px;
+    object-fit: contain;
+}
+ */
+
+/* MACBOOK */
+
+.macbook {
+    background: #FAFAFA;
+    background-image: url("images/home/macbook-pro.jpg");
+    background-repeat: no-repeat;
+    background-size: 50%;
+    background-position: center 220px;
+}
+
+
+
+/* IPHONE 11 PRO */
+
+.iphone-pro {
+    background: #000;
+    color: white;
+    background-image: url("images/home/iphone11-pro-bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* IPHONE 11 */
+
+.iphone {
+    background: #f5f5f7;
+    background-image: url("images/home/iphone11-bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* SIX SMALL BOXES */
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0px;
+    background: white;
+}
+
+.box {
+    margin: 5px;
+    height: 600px;
+    text-align: center;
+    overflow: hidden;
+    padding-top: 50px;
+}
+
+.box h2 {
+    margin: 0;
+    font-size: 45px;
+}
+
+.box p {
+    font-size: 20px;
+    margin: 5px 0 8px;
+    padding: 10px;
+}
+
+.box img {
+    display: block;
+    width: 80%;
+    height: 270px;
+    object-fit: contain;
+    margin: 10px auto 0;
+}
+
+
+/* WATCH */
+
+.watch {
+    background: #fff;
+    background-image: url("images/home/watch-series-5.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.watch .title-image {
+    width: 130px;
+    height: auto;
+    margin: 0 auto 5px;
+}
+
+
+/* CARD */
+
+.card {
+    background: #FAFAFA;
+    background-image: url("images/home/apple-card.jpg");
+    background-size: 170%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.card .title-image {
+    width: 150px;
+    height: auto;
+    margin: 0 auto 5px;
+}
+
+
+/* TV */
+
+.tv {
+    background: #FAFAFA;
+    background-image: url("images/home/apple-tv-background.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.tv .title-image {
+    width: 70px;
+    height: auto;
+    margin: 0 auto 0;
+}
+
+.tv img:not(.title-image) {
+    width: 65%;
+    height: auto;
+    margin-top: 195px;
+}
+.tvlinks a {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    color: purple;
+    margin-top: 200px;
+}
+
+
+/* AIRPODS */
+
+.airpods {
+    background: #000;
+    color: white;
+    background-image: url("images/home/air-pods.jpg");
+    background-size: 40%;
+    background-repeat: no-repeat;
+    background-position: center 90%;
+}
+
+
+/* SMALL MAC */
+
+.small-mac {
+    background: #FAFAFA;
+    background-image: url("images/home/mac-laptop.jpg");
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center 80%;
+}
+
+
+/* IPAD */
+
+.ipad {
+    background: #FAFAFA;
+    background-image: url("images/home/new-ipad.jpg");
+    background-size: 170%;
+    background-repeat: no-repeat;
+    background-position: center 50%;
+}
+
+.ipad .title-image {
+    width: 70px;
+    height: auto;
+    margin: 0 auto 5px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #f5f5f7;
+    color: #555;
+    padding: 25px 8%;
+    font-size: 11px;
+}
+
+.footer-note {
+    max-width: 1000px;
+    margin: auto;
+    border-bottom: 1px solid #d2d2d2;
+    padding-bottom: 15px;
+}
+
+.footer-note p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.footer-columns {
+    max-width: 1000px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+}
+
+.footer-columns h3 {
+    color: #222;
+    font-size: 11px;
+    margin: 0 0 8px;
+}
+
+.footer-columns a {
+    display: block;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.footer-columns h3:not(:first-child) {
+    margin-top: 18px;
+}
+
+.footer-bottom {
+    max-width: 1000px;
+    margin: auto;
+    border-top: 1px solid #d2d2d2;
+    padding-top: 15px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.footer-bottom p {
+    margin-right: auto;
+}
+
+.footer-bottom a {
+    color: #555;
+}
+
+.footer-bottom span {
+    margin-left: auto;
+}
+
+.footer-bottom img {
+    width: 12px;
+    height: 12px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    nav {
+        padding: 0 15px;
+    }
+
+    nav a:nth-child(2),
+    nav a:nth-child(3),
+    nav a:nth-child(4),
+    nav a:nth-child(5),
+    nav a:nth-child(6),
+    nav a:nth-child(7),
+    nav a:nth-child(8) {
+        display: none;
+    }
+
+    .hero {
+        height: 350px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero img {
+        width: 90%;
+        height: 230px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .box {
+        height: 380px;
+    }
+
+    .footer-columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+    }
+}
